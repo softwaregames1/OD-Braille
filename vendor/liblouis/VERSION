@@ -1,0 +1,2 @@
+liblouis v3.40.0 (https://github.com/liblouis/liblouis), built with emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 7.0.5 (8a4769663e53a3b44b1da03809cb079b45e032a4)
+Tables: en-ueb-g1.ctb en-ueb-g2.ctb en-ueb-chardefs.uti en-ueb-math.ctb braille-patterns.cti latinLetterDef6Dots.uti latinUppercaseComp6.uti spaces.uti en-us-brf.dis text_nabcc.dis

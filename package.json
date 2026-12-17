@@ -1,0 +1,29 @@
+{
+  "name": "od-braille",
+  "private": true,
+  "version": "0.1.0",
+  "description": "OD Braille: Braille Ready Format (.brf) export for OpenDraft, in Unified English Braille (grade 1 and 2) via liblouis.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "link-core": "node scripts/link-core.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "package": "vite build -c vite.runtime.config.ts",
+    "build:liblouis": "scripts/build-liblouis.sh",
+    "e2e": "node test-script/e2e.mjs"
+  },
+  "peerDependencies": {
+    "@tiptap/core": "^2.27.2",
+    "i18next": "^26.7.1",
+    "react": "^19.2.4",
+    "react-i18next": "^17.1.12"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0",
+    "typescript": "5.9.3",
+    "vite": "8.0.3",
+    "vitest": "4.1.9"
+  }
+}
